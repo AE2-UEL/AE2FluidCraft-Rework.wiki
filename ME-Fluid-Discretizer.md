@@ -1,11 +1,11 @@
 The **ME Fluid Discretizer** is a device that, when attached to ME network, exposes the contents of its fluid storage grid as items, which take the form of "fluid drops".
 
-It does this by functioning as a sort of storage bus: when fluid drops are removed from its storage via the item grid, it extracts the corresponding fluid from the fluid grid.
-
-Conversely, when fluid drops inserted into its storage via the item grid, it injects the corresponding fluid into the fluid grid.
 Each fluid drop is equivalent to one mB of its respective fluid, which means a full stack of them is equivalent to 64 mB.
 But these drops are only worked as helper items, **they don't have an actual usage**.
 So you would better not mess with these drops to avoid possible bugs.
+When you are actually doing you fluid auto crafting setup, you only need to deal with the **real** fluid ([1.7.10] or fluid packets) instead of these drops.
+
+Drops will get removed in future.
 
 This is the central mechanic that makes fluid autocrafting possible.<br>
 Every AE network only need one ME Fluid Discretizer. If you put multiple ME Fluid Discretizer in the network, it will cause some visual bugs.<br>
