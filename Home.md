@@ -9,3 +9,5 @@ Device Introduction:<br>
 [ME Fluid Packet Decoder](https://github.com/GlodBlock/AE2FluidCraft-Rework/wiki/ME-Fluid-Packet-Decoder)<br>
 [Ingredient Buffer](https://github.com/GlodBlock/AE2FluidCraft-Rework/wiki/Ingredient-Buffer)<br>
 
+An Example Setup:<br>
+[Do Automation with AE2FC](https://github.com/GlodBlock/AE2FluidCraft-Rework/wiki/Example-to-Do-Automation-with-AE2FC/_history)<br>
