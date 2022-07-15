@@ -13,10 +13,10 @@ Notice: You also can encode fluid as output product. It doesn't have any limitat
 
 The encoded pattern with fluid:
 <img src="https://user-images.githubusercontent.com/60341015/178494162-4581b17a-1c28-4abf-9d66-48204f6b7888.png" width="40"><br>
-Now you can put it in ME Interface or ME Dual Interface like normal patterns.
+Now you can put it in ME Interface or [ME Dual Interface](https://github.com/GlodBlock/AE2FluidCraft-Rework/wiki/ME-Dual-Interface) like normal patterns.
 
 [1.7.10]
-When you put the fluid pattern in **ME Dual Interface**, it will output the fluid in pattern direcly.
+When you put the fluid pattern in **[ME Dual Interface](https://github.com/GlodBlock/AE2FluidCraft-Rework/wiki/ME-Dual-Interface)**, it will output the fluid in pattern direcly.
 
 <img src="https://user-images.githubusercontent.com/60341015/178498401-5e9e7e1b-121e-446f-bfdc-cb449964179e.gif" width="600">
 
@@ -24,15 +24,15 @@ If you put the fluid pattern in **ME Interface**, it will output the fluid packe
 
 <img src="https://user-images.githubusercontent.com/60341015/178501231-ac1eea36-b497-4312-b815-7efee077a0f0.png" width="400">
 
-The fluid packet can be turn back to real fluid with **ME Fluid Packet Decoder**
+The fluid packet can be turn back to real fluid with **[ME Fluid Packet Decoder](https://github.com/GlodBlock/AE2FluidCraft-Rework/wiki/ME-Fluid-Packet-Decoder)**
 
 It is an intended feature, you can turn this off in config file:
 ```
 # Enable this to make normal ME Interface can emit fluid with fluid pattern, like the Fluid Interface. [default: false]
     B:"No Fluid Packet"=false
 ```
-Set it true and ME Interface will output real fluid like ME Dual Interface
+Set it true and ME Interface will output real fluid like [ME Dual Interface](https://github.com/GlodBlock/AE2FluidCraft-Rework/wiki/ME-Dual-Interface)
 
 [1.12.2]
 
-You can put the pattern in **ME Dual Interface** and **ME Interface**. Both of them will output the real fluid in pattern.
+You can put the pattern in **[ME Dual Interface](https://github.com/GlodBlock/AE2FluidCraft-Rework/wiki/ME-Dual-Interface)** and **ME Interface**. Both of them will output the real fluid in pattern.
