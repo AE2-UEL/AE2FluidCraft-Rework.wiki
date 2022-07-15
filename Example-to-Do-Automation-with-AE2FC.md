@@ -1,6 +1,7 @@
-This a basic setup to begin fluid auto-crafting with AE2FC:
+This a basic setup to begin fluid auto-crafting with AE2FC:<br>
 
-<img src="https://user-images.githubusercontent.com/60341015/178999075-bfda0966-3667-4ab4-877e-c201534f3bad.png" width="600">
+<img src="https://user-images.githubusercontent.com/60341015/178999075-bfda0966-3667-4ab4-877e-c201534f3bad.png" width="600"><br>
+The leftmost block is ME Fluid Discretizer, every AE network needs one. But never put **multiple ME Fluid Discretizers** in one network!
 
 This is what we want to craft. One is 1 fluid input and 6 item input, another one is item -> fluid recipe:<br>
 <img src="https://user-images.githubusercontent.com/60341015/178999947-46279087-e9c5-4d0f-871a-01f36da4d5f6.png" width="400">
