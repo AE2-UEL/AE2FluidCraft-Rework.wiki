@@ -6,7 +6,11 @@ You only need to click the slot with the fluid container, and the terminal will 
 
 <img src="https://user-images.githubusercontent.com/60341015/178490548-28ca8089-1ce8-4e65-a63c-96563ab1663d.png" width="400">
 
-If you installed Not Enough Items/Just Enough Items, you can click the '+' button to transfer the recipe to pattern directly.
+You also can click mouse middle button to open amount change GUI:
+
+<img src="https://user-images.githubusercontent.com/60341015/193410419-e3bd2b27-204f-44fd-9276-c9f2ceedd0f5.gif" width="600">
+
+If you installed Not Enough Items/Just Enough Items, you can click the '?'/'+' button to transfer the recipe to pattern directly.
 <img src="https://user-images.githubusercontent.com/60341015/178493201-52d6f8d2-d805-41d9-a022-d54a5bf44cfe.png" width="400">
 
 Notice: You also can encode fluid as output product. It doesn't have any limitation on the types of input/output ingredient.
@@ -35,4 +39,10 @@ Set it true and ME Interface will output real fluid like [ME Dual Interface](htt
 
 [1.12.2]
 
-You can put the pattern in **[ME Dual Interface](https://github.com/GlodBlock/AE2FluidCraft-Rework/wiki/ME-Dual-Interface)** and **ME Interface**. Both of them will output the real fluid in pattern.
+You can put the pattern in **[ME Dual Interface](https://github.com/GlodBlock/AE2FluidCraft-Rework/wiki/ME-Dual-Interface)** and **ME Interface**.
+
+Click the button to enable/disable the fluid packet mode:
+
+<img src="https://user-images.githubusercontent.com/60341015/193410079-c7a5903d-8348-4f30-a3e9-6fb26831e548.png" width="400">
+
+In fluid packet mode, the interface will send fluid packet item. In real fluid mode, it will send to real fluid.
